@@ -1,11 +1,11 @@
-Evaluation occurs every 1 million training interactions. As in the paper we evaluate the agent for 500K frames. Figures show average reward during an episode, colored region represents standard deviation. Best average rewards over episode during training are shown in the table along with a comparison with results from the paper.
+Evaluation occurs after every 1 million training interactions. As in the paper we evaluate the agent for 500K frames. Figures show average reward during an episode, colored regions represent standard deviations. Average reward is smoothed by convolving with a kernel of size 5. Best average reward over an episode is shown in the table along with the results from the paper.
 
 | Env | Reward (ours) | Reward (in paper) |
 | --- | ------------- | ----------------- |
-| Breakout | 856 | 742 | 
-| Beam Rider | 19 945 | 34 821 |
+| Breakout | 858 | 742 | 
+| Beam Rider | 22 924.17 | 34 821 |
 | Pong | 20 | 21 |
-| Space Invaders | 22 493 | 20 972 |
+| Space Invaders | 101 657.5 | 20 972 |
 
 
 ## Breakout
