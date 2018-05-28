@@ -6,6 +6,7 @@ Evaluation occurs after every 1 million training interactions. As in the paper w
 | Beam Rider | 22 924.17 | 34 821 |
 | Pong | 20 | 21 |
 | Space Invaders | 101 657.5 | 20 972 |
+| Seaquest | 40 220 | 8 262 |
 
 
 ## Breakout
